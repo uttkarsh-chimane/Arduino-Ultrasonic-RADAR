@@ -286,9 +286,3 @@ By combining embedded programming with Processing-based visualization, the syste
 It also provides practical experience in sensor interfacing, motor control, serial communication, and graphical data visualization.
 
 ---
-
-<p align="center">
-  <b>Built using Arduino UNO, HC-SR04 & Processing IDE</b>
-  <br>
-  Exploring Embedded Systems through Practical Implementation.
-</p>
