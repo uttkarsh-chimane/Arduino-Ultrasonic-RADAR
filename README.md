@@ -201,7 +201,7 @@ Where:
 The ultrasonic sensor emits sound waves and receives the reflected waves from nearby objects. Arduino calculates the distance using the echo time and associates the measurement with the current servo angle.
 
 <p align="center">
-  <img src="Images/radar-principle.png" width="85%" alt="Ultrasonic RADAR Working Principle" />
+  <img src="Images/Radar-Principle.png" width="85%" alt="Ultrasonic RADAR Working Principle" />
 </p>
 
 ## 📡 RADAR Output
@@ -213,7 +213,7 @@ The Processing-based graphical interface displays the scanning movement and dete
 - **Distance markings:** Represent the approximate distance of detected objects.
 - **Angular markings:** Indicate the scanning position.
 
-### Live RADAR Visualization
+### RADAR Visualization
 
 <p align="center">
   <img src="Images/radar-output.gif" width="85%" alt="Arduino Ultrasonic RADAR Live Output" />
